@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Add Student</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+    <a href="dashboard.html">Home</a>
+    <a href="add.html" class="active">Add Student</a>
+    <a href="view.html">View Students</a>
+    <a href="index.html" onclick="logout()">Logout</a>
+</nav>
+
+<div class="form-box">
+    <center>
+    <h2>Add Student</h2>
+
+    <input id="name" type="text" placeholder="Full Name">
+    <input id="age" type="number" placeholder="Age">
+    <input id="grade" type="text" placeholder="Grade">
+    <button onclick="addStudent()">Add Student</button>
+
+    <p id="msg"></p>
+    </center>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

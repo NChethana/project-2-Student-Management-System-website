@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>View Students</title>
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+
+<body>
+
+<nav>
+    <a href="dashboard.html">Home</a>
+    <a href="add.html">Add Student</a>
+    <a href="view.html" class="active">View Students</a>
+    <a href="index.html" onclick="logout()">Logout</a>
+</nav>
+
+<h2 class="SR">Student Records</h2>
+
+<input type="text" id="searchBox" placeholder="Search by name..." onkeyup="searchStudent()">
+
+<table id="studentTable">
+    <thead>
+        <tr>
+            <th>Name</th><th>Age</th><th>Grade</th><th>Actions</th>
+        </tr>
+    </thead>
+    <tbody></tbody>
+</table>
+
+<br>
+<button onclick="previewReport()">Preview Report</button>
+<button onclick="downloadReport()">Download Report</button>
+
+<div id="reportPreview" class="report-box"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
